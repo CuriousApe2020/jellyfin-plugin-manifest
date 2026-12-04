@@ -8,6 +8,14 @@
         "overview": "Sucht und l\u00e4dt Inhalte aus den Mediatheken \u00fcber die MediathekViewWeb-API. Community-Fork mit zus\u00e4tzlichen Funktionen (Nebenspur-Erkennung, Originalversion-Sprachaufl\u00f6sung, Sender-\u00fcbergreifende Tonspur-Gruppierung).",
         "versions": [
             {
+                "version": "0.0.0.39",
+                "changelog": "Neu: Qualit\u00e4t automatisch verbessern (Abo-Option im Reiter Download, auch als Abo-Standardwert; standardm\u00e4\u00dfig aus). Ist eine Folge nur in schlechterer Qualit\u00e4t angekommen \u2013 z.B. weil die HD-Datei des Senders gerade nicht erreichbar war \u2013, wird sie bei einem der n\u00e4chsten Abo-L\u00e4ufe ersetzt, sobald eine h\u00f6her aufgel\u00f6ste Fassung erreichbar ist, samt Tonspur-Dateien wie der Originalversion.\r\n\r\nGleich lang (h\u00f6chstens 1 Bild Unterschied): Untertitel-Dateien und in der Videodatei Eingebettetes bleiben.\r\n\r\nAndere L\u00e4nge: alles wird nach den Einstellungen des Abos neu geladen (Video, Tonspuren, Untertitel) und nur gemeinsam getauscht, wenn alles angekommen ist und zusammenpasst. L\u00e4sst sich etwas nicht neu laden (eigene Untertitel, selbst eingebaute Spuren), bleibt die Folge unver\u00e4ndert.",
+                "timestamp": "2026-12-04T11:21:29Z",
+                "sourceUrl": "https://github.com/CuriousApe2020/jellyfin-plugin-MediathekViewDL/releases/download/v0.0.0.39/curiousapes-mediathekview-downloader_0.0.0.39.zip",
+                "checksum": "938a5568d0b54e46d2fa190a97687f52",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.0.0.38",
                 "changelog": "",
                 "timestamp": "2026-12-04T10:21:49Z",
