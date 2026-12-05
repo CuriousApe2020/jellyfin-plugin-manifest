@@ -8,6 +8,14 @@
         "overview": "Sucht und l\u00e4dt Inhalte aus den Mediatheken \u00fcber die MediathekViewWeb-API. Community-Fork mit zus\u00e4tzlichen Funktionen (Nebenspur-Erkennung, Originalversion-Sprachaufl\u00f6sung, Sender-\u00fcbergreifende Tonspur-Gruppierung).",
         "versions": [
             {
+                "version": "0.0.0.40",
+                "changelog": "Fehlerbehebung: arte-Serien mit mehreren Staffeln (z.B. \u201eAshes to Ashes\u201c, \u201eLife on Mars\u201c). MediathekView liefert die Titel ohne Staffel (\u201e\u2026 - (1/8)\u201c f\u00fcr jede Staffel), dadurch landeten alle Staffeln einer Folge in derselben Datei \u2013 nur eine kam an, die anderen galten als geladen. Staffel und Folge werden jetzt aus arte's Seitenadresse gelesen (\u201e\u2026-staffel-3-1-8/\u201c), die Folgen hei\u00dfen S03E01 usw. Bereits betroffene Abos: erweiterte Duplikaterkennung einschalten, Verlauf zur\u00fccksetzen und die alte Datei ohne Staffel l\u00f6schen.\r\n\r\nFehlerbehebung: ver\u00f6ffentlicht ein Sender eine Sendung neu (z.B. ZDF den James Bond unter \u201e\u2026/4/\u201c statt \u201e\u2026/1/\u201c), bekommt sie bei MediathekView eine neue ID und neue Adressen und wurde nicht mehr wiedererkannt. Jetzt erkennt das Abo sie am Zielpfad: liegt dort eine Datei, die dieses Abo geschrieben hat, gilt sie als vorhanden. Die automatische Qualit\u00e4tsverbesserung pr\u00fcft auch solche Eintr\u00e4ge; dann entscheidet die gemessene Aufl\u00f6sung.",
+                "timestamp": "2026-12-05T19:26:07Z",
+                "sourceUrl": "https://github.com/CuriousApe2020/jellyfin-plugin-MediathekViewDL/releases/download/v0.0.0.40/curiousapes-mediathekview-downloader_0.0.0.40.zip",
+                "checksum": "338be6ead5c83a4ae70c1e72ac18a0cb",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.0.0.39",
                 "changelog": "Neu: Qualit\u00e4t automatisch verbessern (Abo-Option im Reiter Download, auch als Abo-Standardwert; standardm\u00e4\u00dfig aus). Ist eine Folge nur in schlechterer Qualit\u00e4t angekommen \u2013 z.B. weil die HD-Datei des Senders gerade nicht erreichbar war \u2013, wird sie bei einem der n\u00e4chsten Abo-L\u00e4ufe ersetzt, sobald eine h\u00f6her aufgel\u00f6ste Fassung erreichbar ist, samt Tonspur-Dateien wie der Originalversion.\r\n\r\nGleich lang (h\u00f6chstens 1 Bild Unterschied): Untertitel-Dateien und in der Videodatei Eingebettetes bleiben.\r\n\r\nAndere L\u00e4nge: alles wird nach den Einstellungen des Abos neu geladen (Video, Tonspuren, Untertitel) und nur gemeinsam getauscht, wenn alles angekommen ist und zusammenpasst. L\u00e4sst sich etwas nicht neu laden (eigene Untertitel, selbst eingebaute Spuren), bleibt die Folge unver\u00e4ndert.",
                 "timestamp": "2026-12-04T11:21:29Z",
