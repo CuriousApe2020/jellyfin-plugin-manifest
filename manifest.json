@@ -8,6 +8,14 @@
         "overview": "Sucht und l\u00e4dt Inhalte aus den Mediatheken \u00fcber die MediathekViewWeb-API. Community-Fork mit zus\u00e4tzlichen Funktionen (Nebenspur-Erkennung, Originalversion-Sprachaufl\u00f6sung, Sender-\u00fcbergreifende Tonspur-Gruppierung).",
         "versions": [
             {
+                "version": "0.0.0.41",
+                "changelog": "Fehlerbehebung: die geplante Aufgabe \u201eMediathek .strm Bereinigung\u201c schlug bei jedem Lauf mit einem Fehler fehl. Sie bleibt ausgesetzt, bis sie die getrennten Pfade f\u00fcr Serien und Filme kennt, meldet das jetzt aber nur als Warnung.\r\n\r\nFehlerbehebung: wurde ein Download-Lauf abgebrochen, w\u00e4hrend die automatische Qualit\u00e4tsverbesserung Adressen pr\u00fcfte, galt jede Qualit\u00e4tsstufe als ung\u00fcltig (je ein Fehler mit Stacktrace), danach hie\u00df es f\u00e4lschlich \u201eandere L\u00e4nge\u201c. Ein Abbruch beendet den Lauf jetzt sauber; eine echte Zeit\u00fcberschreitung z\u00e4hlt weiterhin als nicht erreichbar.",
+                "timestamp": "2026-12-05T19:57:56Z",
+                "sourceUrl": "https://github.com/CuriousApe2020/jellyfin-plugin-MediathekViewDL/releases/download/v0.0.0.41/curiousapes-mediathekview-downloader_0.0.0.41.zip",
+                "checksum": "fb4a2ee017479899d9af6899cad0e728",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.0.0.40",
                 "changelog": "Fehlerbehebung: arte-Serien mit mehreren Staffeln (z.B. \u201eAshes to Ashes\u201c, \u201eLife on Mars\u201c). MediathekView liefert die Titel ohne Staffel (\u201e\u2026 - (1/8)\u201c f\u00fcr jede Staffel), dadurch landeten alle Staffeln einer Folge in derselben Datei \u2013 nur eine kam an, die anderen galten als geladen. Staffel und Folge werden jetzt aus arte's Seitenadresse gelesen (\u201e\u2026-staffel-3-1-8/\u201c), die Folgen hei\u00dfen S03E01 usw. Bereits betroffene Abos: erweiterte Duplikaterkennung einschalten, Verlauf zur\u00fccksetzen und die alte Datei ohne Staffel l\u00f6schen.\r\n\r\nFehlerbehebung: ver\u00f6ffentlicht ein Sender eine Sendung neu (z.B. ZDF den James Bond unter \u201e\u2026/4/\u201c statt \u201e\u2026/1/\u201c), bekommt sie bei MediathekView eine neue ID und neue Adressen und wurde nicht mehr wiedererkannt. Jetzt erkennt das Abo sie am Zielpfad: liegt dort eine Datei, die dieses Abo geschrieben hat, gilt sie als vorhanden. Die automatische Qualit\u00e4tsverbesserung pr\u00fcft auch solche Eintr\u00e4ge; dann entscheidet die gemessene Aufl\u00f6sung.",
                 "timestamp": "2026-12-05T19:26:07Z",
