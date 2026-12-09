@@ -8,6 +8,14 @@
         "overview": "Sucht und l\u00e4dt Inhalte aus den Mediatheken \u00fcber die MediathekViewWeb-API. Community-Fork mit zus\u00e4tzlichen Funktionen (Nebenspur-Erkennung, Originalversion-Sprachaufl\u00f6sung, Sender-\u00fcbergreifende Tonspur-Gruppierung).",
         "versions": [
             {
+                "version": "0.0.0.51",
+                "changelog": "",
+                "timestamp": "2026-12-09T14:20:46Z",
+                "sourceUrl": "https://github.com/CuriousApe2020/jellyfin-plugin-MediathekViewDL/releases/download/v0.0.0.51/curiousapes-mediathekview-downloader_0.0.0.51.zip",
+                "checksum": "05e0ba86e92a17b0dfbcf196df93db89",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.0.0.47",
                 "changelog": "",
                 "timestamp": "2026-12-08T00:09:24Z",
