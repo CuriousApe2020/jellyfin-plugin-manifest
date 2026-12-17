@@ -8,6 +8,14 @@
         "overview": "Sucht und l\u00e4dt Inhalte aus den Mediatheken \u00fcber die MediathekViewWeb-API. Community-Fork mit zus\u00e4tzlichen Funktionen (Nebenspur-Erkennung, Originalversion-Sprachaufl\u00f6sung, Sender-\u00fcbergreifende Tonspur-Gruppierung).",
         "versions": [
             {
+                "version": "0.0.0.80",
+                "changelog": "Stand des Originals \u00fcbernommen: gef\u00fchrte Einrichtungs-Tour statt Assistent, Plugin-Bild in der Plugin-\u00dcbersicht, Auswahl der Wochentage im Abo (Reiter Suche). Der bisherige Schalter \u201eSendungen am Wochenende \u00fcberspringen\u201c geht darin auf: beim n\u00e4chsten \u00d6ffnen eines Abos wird daraus Mo\u2013Fr. Alle Funktionen des Forks bleiben erhalten.",
+                "timestamp": "2026-12-17T20:29:26Z",
+                "sourceUrl": "https://github.com/CuriousApe2020/jellyfin-plugin-MediathekViewDL/releases/download/v0.0.0.80/curiousapes-mediathekview-downloader_0.0.0.80.zip",
+                "checksum": "d2205195e4a2caaa99d1423d96b596b2",
+                "targetAbi": "12.0.0.0"
+            },
+            {
                 "version": "0.0.0.77",
                 "changelog": "",
                 "timestamp": "2026-12-15T23:31:29Z",
@@ -279,6 +287,7 @@
                 "checksum": "af9a53751f951d70978e96e05ee75a90",
                 "targetAbi": "10.11.0.0"
             }
-        ]
+        ],
+        "imageUrl": "https://raw.githubusercontent.com/CuriousApe2020/jellyfin-plugin-MediathekViewDL/master/Images/mediathekviewdl.png"
     }
 ]
